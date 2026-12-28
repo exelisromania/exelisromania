@@ -147,33 +147,40 @@ E un proiect personal și nu are deocamdată o versiune de descărcat.
 
 ## 🎄 Etichete de Moș Crăciun
 
-![Etichete de Moș Crăciun](imagini/craciun-cover.jpg)
+![Etichete de Moș Crăciun](imagini/craciun.jpg)
 
-Scrii numele copiilor, alegi modelul și descarci etichetele gata de printat și de lipit pe cadouri.
+Scrii numele copiilor, alegi modelul și descarci etichetele gata de printat și de lipit pe cadouri. Pagina te duce pas cu pas, și pe telefon.
 
 - 200 de modele în 10 categorii, fiecare arătat cu numele scris de tine.
 - Etichete de colet „Poșta de la Polul Nord”, cu expeditor, destinatar și ștampilă.
 - Autocolante „Fragil”, „A nu se deschide până pe 25 decembrie” și „Verificat de spiriduși”.
 - 5 mărimi, plus una aleasă de tine.
-- Numele și adresele rămân doar pe calculatorul tău.
+- Numele și adresele rămân doar în browserul tău.
 
-![Câteva dintre modele](imagini/craciun-modele.jpg)
+| | |
+| --- | --- |
+| ![Câteva dintre modele](imagini/craciun-categorii.jpg) | ![Etichete de colet](imagini/craciun-colete.jpg) |
 
-**[Deschide pagina →](https://exelisromania.github.io/etichete-mos-craciun/)**
+**[Vezi proiectul, cu toate imaginile →](https://github.com/exelisromania/etichete-mos-craciun)** · **[Deschide pagina →](https://exelisromania.github.io/etichete-mos-craciun/)**
 
 ---
 
 ## 🎁 Etichete de Moș Nicolae
 
-![Etichete de Moș Nicolae](imagini/nicolae-modele.jpg)
+![Etichete de Moș Nicolae](imagini/nicolae.jpg)
 
 Același lucru, pentru ghetuțele din 6 decembrie.
 
 - 30 de modele în 5 categorii.
 - Etichete de colet „Livrare prioritară”, pe care bifezi „Cuminte” sau „Nuielușă”.
+- Autocolante „Fragil”, „A nu se deschide până pe 6 decembrie” și „Verificat de Moș Nicolae”.
 - Foi A4 cu linii de tăiere, ca PDF sau direct la imprimantă.
 
-**[Deschide pagina →](https://exelisromania.github.io/etichete-mos-nicolae/)**
+| | |
+| --- | --- |
+| ![Fiecare copil, cu eticheta lui](imagini/nicolae-nume.jpg) | ![Etichete de colet](imagini/nicolae-colete.jpg) |
+
+**[Vezi proiectul, cu toate imaginile →](https://github.com/exelisromania/etichete-mos-nicolae)** · **[Deschide pagina →](https://exelisromania.github.io/etichete-mos-nicolae/)**
 
 ---
 
