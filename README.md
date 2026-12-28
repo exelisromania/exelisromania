@@ -118,15 +118,13 @@ Armează și dezarmează o centrală de alarmă Paradox MG5050 prin SMS și îț
 - Fiecare comandă cere un cifru, ca la seif.
 - Starea se schimbă doar după ce confirmă centrala.
 - În registru vezi cine a armat sau a dezarmat, când și cum.
-- Restul familiei vede starea în timp real.
+- Primești notificare la fiecare SMS de la centrală, și cu aplicația închisă.
 
 | | |
 | --- | --- |
 | ![Cifrul de seif](imagini/guard-cifru.jpg) | ![Registrul](imagini/guard-registru.jpg) |
 
-E un proiect personal și nu are deocamdată o versiune de descărcat.
-
-**[Vezi proiectul, cu toate imaginile →](https://github.com/exelisromania/exelis-guard-web)**
+**[Vezi proiectul, cu toate imaginile →](https://github.com/exelisromania/exelis-guard-web)** · **[Descarcă pentru Android →](https://github.com/exelisromania/exelis-guard-web/raw/main/descarca/ExelisGuard-1.7.3.apk)**
 
 ---
 
