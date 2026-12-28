@@ -2,17 +2,17 @@
 
 Fac programe, aplicații de telefon și site-uri sub numele **Exelis Code**. Toate sunt în română. Le vezi și pe **[exelis-code.netlify.app](https://exelis-code.netlify.app)**.
 
-| Proiect | Ce este | Unde merge |
-| --- | --- | --- |
-| [💜 Site Exelis Code](#-site-exelis-code) | Site-ul studioului, cu toate proiectele | Online |
-| [🏢 FLM HUB](#-flm-hub) | Platforma firmei pentru promoteri și delegații | Pe serverul firmei |
-| [🎬 Exelis Movies Manager](#-exelis-movies-manager) | Biblioteca ta de filme | Windows |
-| [📰 Exelis 24h News](#-exelis-24h-news) | Știri verificate din sute de surse | Windows, Android |
-| [🚗 YouTube on Touareg](#-youtube-on-touareg) | YouTube pe ecranul mașinii, când stai pe loc | Android Auto |
-| [📺 Exelis Android Media](#-exelis-android-media) | TV, radio, YouTube și fișierele tale în mașină | Android, Android Auto |
-| [🛡️ Exelis Guard](#%EF%B8%8F-exelis-guard) | Alarma casei, pe telefon | Android, iPhone |
-| [🎄 Etichete de Moș Crăciun](#-etichete-de-moș-crăciun) | Etichete de cadou de printat | În browser |
-| [🎁 Etichete de Moș Nicolae](#-etichete-de-moș-nicolae) | Etichete pentru 6 decembrie | În browser |
+| Proiect | Ce este | Unde merge | Descarcă |
+| --- | --- | --- | --- |
+| [💜 Site Exelis Code](#-site-exelis-code) | Site-ul studioului, cu toate proiectele | Online | [Deschide](https://exelis-code.netlify.app) |
+| [🏢 FLM HUB](#-flm-hub) | Platforma firmei pentru promoteri și delegații | Pe serverul firmei | Doar pentru firmă |
+| [🎬 Exelis Movies Manager](#-exelis-movies-manager) | Biblioteca ta de filme | Windows | În curând |
+| [📰 Exelis 24h News](#-exelis-24h-news) | Știri verificate din sute de surse | Windows, Android | [Windows](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-NEWS-PC-Setup-1.0.8.exe) · [Android](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-24H-NEWS-1.4.3.apk) |
+| [🚗 YouTube on Touareg](#-youtube-on-touareg) | YouTube pe ecranul mașinii, când stai pe loc | Android Auto | [Android](https://raw.githubusercontent.com/exelisromania/touareg-video-updates/main/ExelisCarView-1.30.apk) |
+| [📺 Exelis Android Media](#-exelis-android-media) | TV, radio, YouTube și fișierele tale în mașină | Android, Android Auto | Nu încă |
+| [🛡️ Exelis Guard](#%EF%B8%8F-exelis-guard) | Alarma casei, pe telefon | Android, iPhone | Nu încă |
+| [🎄 Etichete de Moș Crăciun](#-etichete-de-moș-crăciun) | Etichete de cadou de printat | În browser | [Deschide](https://exelisromania.github.io/etichete-mos-craciun/) |
+| [🎁 Etichete de Moș Nicolae](#-etichete-de-moș-nicolae) | Etichete pentru 6 decembrie | În browser | [Deschide](https://exelisromania.github.io/etichete-mos-nicolae/) |
 
 ---
 
@@ -83,7 +83,7 @@ Adună știri din aproape 300 de surse, din presă și de pe Telegram, și îți
 - Traduce titlurile și textele din alte limbi.
 - Are hartă cu evenimentele din ultimele 24 de ore și un rezumat al zilei citit cu voce tare.
 
-**[Descarcă pentru Windows sau Android →](https://github.com/exelisromania/exelis-news-updates)**
+**[⬇️ Descarcă pentru Windows](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-NEWS-PC-Setup-1.0.8.exe)** · **[⬇️ Descarcă pentru Android](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-24H-NEWS-1.4.3.apk)**
 
 ---
 
@@ -97,7 +97,7 @@ Aplicație Android care arată YouTube pe ecranul mașinii, prin Android Auto. A
 
 E un proiect personal și nu se găsește în Magazin Play.
 
-**[Cum funcționează și codul →](https://github.com/exelisromania/touareg-video)** · **[Descarcă aplicația →](https://github.com/exelisromania/touareg-video-updates)**
+**[Cum funcționează și codul →](https://github.com/exelisromania/touareg-video)** · **[⬇️ Descarcă pentru Android](https://raw.githubusercontent.com/exelisromania/touareg-video-updates/main/ExelisCarView-1.30.apk)**
 
 ---
 
