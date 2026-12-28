@@ -8,7 +8,6 @@ Fac programe, aplicații de telefon și site-uri sub numele **Exelis Code**. Toa
 | [🏢 FLM HUB](#-flm-hub) | Platforma firmei pentru promoteri și delegații | Pe serverul firmei |
 | [🎬 Exelis Movies Manager](#-exelis-movies-manager) | Biblioteca ta de filme | Windows |
 | [📰 Exelis 24h News](#-exelis-24h-news) | Știri verificate din sute de surse | Windows, Android |
-| [🖼️ Manager Poze](#%EF%B8%8F-manager-poze) | Galerie foto cu AI, pe calculatorul tău | Windows |
 | [🚗 YouTube on Touareg](#-youtube-on-touareg) | YouTube pe ecranul mașinii, când stai pe loc | Android Auto |
 | [🛡️ Exelis Guard](#%EF%B8%8F-exelis-guard) | Alarma casei, pe telefon | Android, iPhone |
 | [🎄 Etichete de Moș Crăciun](#-etichete-de-moș-crăciun) | Etichete de cadou de printat | În browser |
@@ -84,21 +83,6 @@ Adună știri din aproape 300 de surse, din presă și de pe Telegram, și îți
 - Are hartă cu evenimentele din ultimele 24 de ore și un rezumat al zilei citit cu voce tare.
 
 **[Descarcă pentru Windows sau Android →](https://github.com/exelisromania/exelis-news-updates)**
-
----
-
-## 🖼️ Manager Poze
-
-Pune în ordine pozele de pe calculator fără să le mute din folderele lor. Inteligența artificială rulează pe calculatorul tău, deci pozele nu pleacă nicăieri când le analizează.
-
-- Cauți descriind poza, în română: „mare la apus” sau „câine pe plajă”.
-- Recunoaște fețele. Pui numele o dată, apoi cauți „Maria la mare”.
-- Vezi pe hartă țările și orașele în care ai făcut poze.
-- Îți arată amintiri din aceeași săptămână a anilor trecuți.
-- Are editor, mărire și curățare pentru pozele vechi, plus „Dă-i viață”, care face dintr-o poză un clip scurt.
-- Merge rapid și cu 50.000 de poze.
-
-**[Descarcă ultima versiune →](https://github.com/exelisromania/manager-poze-updates/releases/latest)**
 
 ---
 
