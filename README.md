@@ -8,7 +8,6 @@ Fac programe, aplicații de telefon și site-uri sub numele **Exelis Code**. Toa
 | [🏢 FLM HUB](#-flm-hub) | Platforma firmei pentru promoteri și delegații | Pe serverul firmei | Doar pentru firmă |
 | [🎬 Exelis Movies Manager](#-exelis-movies-manager) | Biblioteca ta de filme | Windows | În curând |
 | [📰 Exelis 24h News](#-exelis-24h-news) | Știri verificate din sute de surse | Windows, Android | [Windows](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-NEWS-PC-Setup-1.0.8.exe) · [Android](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-24H-NEWS-1.4.3.apk) |
-| [🚗 YouTube on Touareg](#-youtube-on-touareg) | YouTube pe ecranul mașinii, când stai pe loc | Android Auto | [Android](https://raw.githubusercontent.com/exelisromania/touareg-video-updates/main/ExelisCarView-1.30.apk) |
 | [📺 Exelis Android Media](#-exelis-android-media) | TV, radio, YouTube și fișierele tale în mașină | Android, Android Auto | Nu încă |
 | [🛡️ Exelis Guard](#%EF%B8%8F-exelis-guard) | Alarma casei, pe telefon | Android, iPhone | Nu încă |
 | [🎄 Etichete de Moș Crăciun](#-etichete-de-moș-crăciun) | Etichete de cadou de printat | În browser | [Deschide](https://exelisromania.github.io/etichete-mos-craciun/) |
@@ -84,20 +83,6 @@ Adună știri din aproape 300 de surse, din presă și de pe Telegram, și îți
 - Are hartă cu evenimentele din ultimele 24 de ore și un rezumat al zilei citit cu voce tare.
 
 **[⬇️ Descarcă pentru Windows](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-NEWS-PC-Setup-1.0.8.exe)** · **[⬇️ Descarcă pentru Android](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-24H-NEWS-1.4.3.apk)**
-
----
-
-## 🚗 YouTube on Touareg
-
-Aplicație Android care arată YouTube pe ecranul mașinii, prin Android Auto. Am făcut-o pentru un VW Touareg și un Samsung S23 Ultra.
-
-- **Imaginea merge doar cu mașina oprită.** În mers, ecranul se face negru și rămâne doar sunetul.
-- O controlezi de pe ecranul mașinii și cauți cu tastatura ei.
-- Poți alege între YouTube de telefon și YouTube TV.
-
-E un proiect personal și nu se găsește în Magazin Play.
-
-**[Cum funcționează și codul →](https://github.com/exelisromania/touareg-video)** · **[⬇️ Descarcă pentru Android](https://raw.githubusercontent.com/exelisromania/touareg-video-updates/main/ExelisCarView-1.30.apk)**
 
 ---
 
