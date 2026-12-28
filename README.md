@@ -74,6 +74,8 @@ E o aplicație internă, făcută pentru firmă, așa că nu are o versiune de d
 
 ## 📰 Exelis 24h News
 
+![Exelis 24h News](imagini/news.jpg)
+
 Adună știri din aproape 300 de surse, din presă și de pe Telegram, și îți arată cât de sigură e fiecare.
 
 - Vezi cine confirmă o știre, cine o neagă și ce spun verificatorii de fapte.
@@ -82,7 +84,11 @@ Adună știri din aproape 300 de surse, din presă și de pe Telegram, și îți
 - Traduce titlurile și textele din alte limbi.
 - Are hartă cu evenimentele din ultimele 24 de ore și un rezumat al zilei citit cu voce tare.
 
-**[⬇️ Descarcă pentru Windows](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-NEWS-PC-Setup-1.0.8.exe)** · **[⬇️ Descarcă pentru Android](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-24H-NEWS-1.4.3.apk)**
+| | |
+| --- | --- |
+| ![Răspunsul la Verifică știrea](imagini/news-verificare.jpg) | ![Pe telefon](imagini/news-telefon.jpg) |
+
+**[Vezi proiectul, cu toate imaginile →](https://github.com/exelisromania/exelis-news-updates)** · **[⬇️ Descarcă pentru Windows](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-NEWS-PC-Setup-1.0.8.exe)** · **[⬇️ Descarcă pentru Android](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-24H-NEWS-1.4.3.apk)**
 
 ---
 
@@ -169,4 +175,4 @@ Același lucru, pentru ghetuțele din 6 decembrie.
 
 Ai o idee sau vrei un proiect asemănător? Scrie-mi prin formularul de pe **[exelis-code.netlify.app](https://exelis-code.netlify.app)**.
 
-<sub>Filmele din imaginile Exelis Movies Manager și numele din imaginile Exelis Guard sunt inventate pentru prezentare. Siglele posturilor și ale serviciilor din imaginile Exelis Android Media aparțin proprietarilor lor.</sub>
+<sub>Filmele din imaginile Exelis Movies Manager, știrile și publicațiile din imaginile Exelis 24h News și numele din imaginile Exelis Guard sunt inventate pentru prezentare. Siglele posturilor și ale serviciilor din imaginile Exelis Android Media aparțin proprietarilor lor.</sub>
