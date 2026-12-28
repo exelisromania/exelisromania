@@ -1,23 +1,113 @@
 # Salut, sunt Radu Andrei 👋
 
-Fac aplicații și site-uri sub numele **Exelis Code**. Le vezi pe toate, cu imagini, pe **[exelis-code.netlify.app](https://exelis-code.netlify.app)**.
+Fac programe, aplicații de telefon și site-uri sub numele **Exelis Code**. Toate sunt în română. Le vezi și pe **[exelis-code.netlify.app](https://exelis-code.netlify.app)**.
 
-## Proiectele mele
+| Proiect | Ce este | Unde merge |
+| --- | --- | --- |
+| [🎬 Exelis Movies Manager](#-exelis-movies-manager) | Biblioteca ta de filme | Windows |
+| [📰 Exelis 24h News](#-exelis-24h-news) | Știri verificate din sute de surse | Windows, Android |
+| [🖼️ Manager Poze](#%EF%B8%8F-manager-poze) | Galerie foto cu AI, pe calculatorul tău | Windows |
+| [🚗 YouTube on Touareg](#-youtube-on-touareg) | YouTube pe ecranul mașinii, când stai pe loc | Android Auto |
+| [🎄 Etichete de Moș Crăciun](#-etichete-de-moș-crăciun) | Etichete de cadou de printat | În browser |
+| [🎁 Etichete de Moș Nicolae](#-etichete-de-moș-nicolae) | Etichete pentru 6 decembrie | În browser |
 
-### 🎬 [Exelis Movies Manager](https://github.com/exelisromania/exelis-movies-updates)
-Program pentru Windows care face din folderul tău cu filme o bibliotecă, cu postere, note, trailere și subtitrări testate.
+---
 
-### 📰 [Exelis 24h News](https://github.com/exelisromania/exelis-news-updates)
-Aplicație de știri pentru Windows și Android.
+## 🎬 Exelis Movies Manager
 
-### 🖼️ [Manager Poze](https://github.com/exelisromania/manager-poze-updates)
-Program pentru Windows care pune în ordine pozele de pe calculator.
+![Exelis Movies Manager](imagini/movies.jpg)
 
-### 🚗 [YouTube on Touareg](https://github.com/exelisromania/touareg-video)
-Aplicație Android care arată YouTube pe ecranul mașinii, prin Android Auto. Imaginea merge doar cu mașina oprită. [Descarcă aplicația](https://github.com/exelisromania/touareg-video-updates).
+Îi arăți folderul cu filme și face din el o bibliotecă, cu postere, povești, trailere și note de pe IMDb și Cinemagia.
 
-### 🎄 [Etichete de Moș Crăciun](https://exelisromania.github.io/etichete-mos-craciun/)
-200 de modele de etichete pentru cadouri. Scrii numele, alegi modelul și descarci PDF-ul gata de printat.
+- Ții mouse-ul pe un film și vezi scene din el, notele și durata.
+- Testează subtitrările și îți spune care se potrivește.
+- Ține minte ce ai văzut, ce notă ai dat și la ce episod ai rămas.
+- Când nu știi ce să vezi, învârți ruleta și alege ea.
+- Are mod pentru televizor, pe care îl folosești doar cu săgețile.
 
-### 🎁 [Etichete de Moș Nicolae](https://exelisromania.github.io/etichete-mos-nicolae/)
-30 de modele pentru 6 decembrie, tot în PDF gata de printat.
+| | |
+| --- | --- |
+| ![Previzualizarea unui film](imagini/movies-previzualizare.jpg) | ![Ruleta Ce văd diseară](imagini/movies-ruleta.jpg) |
+
+**[Vezi proiectul, cu toate imaginile →](https://github.com/exelisromania/exelis-movies-updates)**
+
+---
+
+## 📰 Exelis 24h News
+
+Adună știri din aproape 300 de surse, din presă și de pe Telegram, și îți arată cât de sigură e fiecare.
+
+- Vezi cine confirmă o știre, cine o neagă și ce spun verificatorii de fapte.
+- Compară cum povestesc același subiect presa din țări și tabere diferite.
+- Ai primit ceva pe WhatsApp? Lipești textul, linkul sau poza și afli dacă e confirmat.
+- Traduce titlurile și textele din alte limbi.
+- Are hartă cu evenimentele din ultimele 24 de ore și un rezumat al zilei citit cu voce tare.
+
+**[Descarcă pentru Windows sau Android →](https://github.com/exelisromania/exelis-news-updates)**
+
+---
+
+## 🖼️ Manager Poze
+
+Pune în ordine pozele de pe calculator fără să le mute din folderele lor. Inteligența artificială rulează pe calculatorul tău, deci pozele nu pleacă nicăieri când le analizează.
+
+- Cauți descriind poza, în română: „mare la apus” sau „câine pe plajă”.
+- Recunoaște fețele. Pui numele o dată, apoi cauți „Maria la mare”.
+- Vezi pe hartă țările și orașele în care ai făcut poze.
+- Îți arată amintiri din aceeași săptămână a anilor trecuți.
+- Are editor, mărire și curățare pentru pozele vechi, plus „Dă-i viață”, care face dintr-o poză un clip scurt.
+- Merge rapid și cu 50.000 de poze.
+
+**[Descarcă ultima versiune →](https://github.com/exelisromania/manager-poze-updates/releases/latest)**
+
+---
+
+## 🚗 YouTube on Touareg
+
+Aplicație Android care arată YouTube pe ecranul mașinii, prin Android Auto. Am făcut-o pentru un VW Touareg și un Samsung S23 Ultra.
+
+- **Imaginea merge doar cu mașina oprită.** În mers, ecranul se face negru și rămâne doar sunetul.
+- O controlezi de pe ecranul mașinii și cauți cu tastatura ei.
+- Poți alege între YouTube de telefon și YouTube TV.
+
+E un proiect personal și nu se găsește în Magazin Play.
+
+**[Cum funcționează și codul →](https://github.com/exelisromania/touareg-video)** · **[Descarcă aplicația →](https://github.com/exelisromania/touareg-video-updates)**
+
+---
+
+## 🎄 Etichete de Moș Crăciun
+
+![Etichete de Moș Crăciun](imagini/craciun-cover.jpg)
+
+Scrii numele copiilor, alegi modelul și descarci etichetele gata de printat și de lipit pe cadouri.
+
+- 200 de modele în 10 categorii, fiecare arătat cu numele scris de tine.
+- Etichete de colet „Poșta de la Polul Nord”, cu expeditor, destinatar și ștampilă.
+- Autocolante „Fragil”, „A nu se deschide până pe 25 decembrie” și „Verificat de spiriduși”.
+- 5 mărimi, plus una aleasă de tine.
+- Numele și adresele rămân doar pe calculatorul tău.
+
+![Câteva dintre modele](imagini/craciun-modele.jpg)
+
+**[Deschide pagina →](https://exelisromania.github.io/etichete-mos-craciun/)**
+
+---
+
+## 🎁 Etichete de Moș Nicolae
+
+![Etichete de Moș Nicolae](imagini/nicolae-modele.jpg)
+
+Același lucru, pentru ghetuțele din 6 decembrie.
+
+- 30 de modele în 5 categorii.
+- Etichete de colet „Livrare prioritară”, pe care bifezi „Cuminte” sau „Nuielușă”.
+- Foi A4 cu linii de tăiere, ca PDF sau direct la imprimantă.
+
+**[Deschide pagina →](https://exelisromania.github.io/etichete-mos-nicolae/)**
+
+---
+
+Ai o idee sau vrei un proiect asemănător? Scrie-mi prin formularul de pe **[exelis-code.netlify.app](https://exelis-code.netlify.app)**.
+
+<sub>Filmele din imaginile Exelis Movies Manager sunt inventate pentru prezentare.</sub>
