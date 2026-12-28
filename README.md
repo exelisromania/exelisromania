@@ -9,6 +9,7 @@ Fac programe, aplicații de telefon și site-uri sub numele **Exelis Code**. Toa
 | [🎬 Exelis Movies Manager](#-exelis-movies-manager) | Biblioteca ta de filme | Windows |
 | [📰 Exelis 24h News](#-exelis-24h-news) | Știri verificate din sute de surse | Windows, Android |
 | [🚗 YouTube on Touareg](#-youtube-on-touareg) | YouTube pe ecranul mașinii, când stai pe loc | Android Auto |
+| [📺 Exelis Android Media](#-exelis-android-media) | TV, radio, YouTube și fișierele tale în mașină | Android, Android Auto |
 | [🛡️ Exelis Guard](#%EF%B8%8F-exelis-guard) | Alarma casei, pe telefon | Android, iPhone |
 | [🎄 Etichete de Moș Crăciun](#-etichete-de-moș-crăciun) | Etichete de cadou de printat | În browser |
 | [🎁 Etichete de Moș Nicolae](#-etichete-de-moș-nicolae) | Etichete pentru 6 decembrie | În browser |
@@ -100,6 +101,29 @@ E un proiect personal și nu se găsește în Magazin Play.
 
 ---
 
+## 📺 Exelis Android Media
+
+![Exelis Android Media](imagini/media.jpg)
+
+Televiziune, radio, YouTube, browser și fișierele de pe telefon, într-o singură aplicație pentru telefon și pentru ecranul mașinii, prin Android Auto.
+
+- Peste 200 de posturi TV și 24 de radiouri, pe categorii, cu preferate, căutare și program TV.
+- Vezi două posturi deodată și alegi care se aude.
+- Digi Online se deschide cu contul tău, direct din lista de posturi.
+- Trei teme complete: Neon, Cinema și Cockpit.
+- La prima pornire te ghidează pas cu pas. La actualizare verifică semnătura și permisiunile înainte să instaleze.
+
+| | |
+| --- | --- |
+| ![Posturile TV](imagini/media-tv.jpg) | ![Două posturi deodată](imagini/media-doua-posturi.jpg) |
+| ![Tema Cinema](imagini/media-cinema.jpg) | ![Tema Cockpit](imagini/media-cockpit.jpg) |
+
+Imaginea e pentru când stai pe loc sau pentru pasager, niciodată pentru cel care conduce.
+
+E un proiect personal, bazat pe [Fermata Media Player](https://github.com/AndreyPavlenko/Fermata) de Andrey Pavlenko (licență GPL v3), și nu are deocamdată o versiune de descărcat.
+
+---
+
 ## 🛡️ Exelis Guard
 
 ![Exelis Guard](imagini/guard.jpg)
@@ -155,4 +179,4 @@ Același lucru, pentru ghetuțele din 6 decembrie.
 
 Ai o idee sau vrei un proiect asemănător? Scrie-mi prin formularul de pe **[exelis-code.netlify.app](https://exelis-code.netlify.app)**.
 
-<sub>Filmele din imaginile Exelis Movies Manager și numele din imaginile Exelis Guard sunt inventate pentru prezentare.</sub>
+<sub>Filmele din imaginile Exelis Movies Manager și numele din imaginile Exelis Guard sunt inventate pentru prezentare. Siglele posturilor și ale serviciilor din imaginile Exelis Android Media aparțin proprietarilor lor.</sub>
