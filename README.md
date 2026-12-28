@@ -5,6 +5,7 @@ Fac programe, aplicații de telefon și site-uri sub numele **Exelis Code**. Toa
 | Proiect | Ce este | Unde merge |
 | --- | --- | --- |
 | [💜 Site Exelis Code](#-site-exelis-code) | Site-ul studioului, cu toate proiectele | Online |
+| [🏢 FLM HUB](#-flm-hub) | Platforma firmei pentru promoteri și delegații | Pe serverul firmei |
 | [🎬 Exelis Movies Manager](#-exelis-movies-manager) | Biblioteca ta de filme | Windows |
 | [📰 Exelis 24h News](#-exelis-24h-news) | Știri verificate din sute de surse | Windows, Android |
 | [🖼️ Manager Poze](#%EF%B8%8F-manager-poze) | Galerie foto cu AI, pe calculatorul tău | Windows |
@@ -29,6 +30,26 @@ Site-ul studioului Exelis Code: o pagină animată, în temă întunecată viole
 - E făcut cu grijă la securitate: fără cod inline, cu reguli stricte de conținut și semnături pe fiecare script.
 
 **[Deschide site-ul →](https://exelis-code.netlify.app)**
+
+---
+
+## 🏢 FLM HUB
+
+![FLM HUB](imagini/flm.jpg)
+
+Platforma internă a firmei Front Line Marketing, care duce un promoter de la poza buletinului până la delegația printată pentru magazin. Înlocuiește foile Excel și actele completate de mână.
+
+- Încarci poza buletinului, iar datele se citesc singure și se verifică: CNP, vârstă, valabilitate.
+- Ține evidența certificatelor de igienă, a fișelor de aptitudine și a IBAN-urilor, cu alerte când expiră ceva.
+- Emite delegații pe șabloanele fiecărei rețele (Auchan, Carrefour și altele), în PDF și Word, cu număr din registru.
+- Are calendar cu cine e în ce magazin și te avertizează dacă un promoter e programat în două locuri.
+- Rulează de pe serverul firmei, cu date comune pentru toți colegii și backup automat.
+
+| | |
+| --- | --- |
+| ![Delegație nouă](imagini/flm-delegatie.jpg) | ![Registrul delegațiilor](imagini/flm-registru.jpg) |
+
+E o aplicație internă, făcută pentru firmă, așa că nu are o versiune de descărcat.
 
 ---
 
