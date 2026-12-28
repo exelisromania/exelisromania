@@ -8,6 +8,7 @@ Fac programe, aplicații de telefon și site-uri sub numele **Exelis Code**. Toa
 | [📰 Exelis 24h News](#-exelis-24h-news) | Știri verificate din sute de surse | Windows, Android |
 | [🖼️ Manager Poze](#%EF%B8%8F-manager-poze) | Galerie foto cu AI, pe calculatorul tău | Windows |
 | [🚗 YouTube on Touareg](#-youtube-on-touareg) | YouTube pe ecranul mașinii, când stai pe loc | Android Auto |
+| [🛡️ Exelis Guard](#%EF%B8%8F-exelis-guard) | Alarma casei, pe telefon | Android, iPhone |
 | [🎄 Etichete de Moș Crăciun](#-etichete-de-moș-crăciun) | Etichete de cadou de printat | În browser |
 | [🎁 Etichete de Moș Nicolae](#-etichete-de-moș-nicolae) | Etichete pentru 6 decembrie | În browser |
 
@@ -76,6 +77,27 @@ E un proiect personal și nu se găsește în Magazin Play.
 
 ---
 
+## 🛡️ Exelis Guard
+
+![Exelis Guard](imagini/guard.jpg)
+
+Armează și dezarmează o centrală de alarmă Paradox MG5050 prin SMS și îți arată mereu dacă e ARMAT sau DEZARMAT.
+
+- Fiecare comandă cere un cifru, ca la seif.
+- Starea se schimbă doar după ce confirmă centrala.
+- În registru vezi cine a armat sau a dezarmat, când și cum.
+- Restul familiei vede starea în timp real.
+
+| | |
+| --- | --- |
+| ![Cifrul de seif](imagini/guard-cifru.jpg) | ![Registrul](imagini/guard-registru.jpg) |
+
+E un proiect personal și nu are deocamdată o versiune de descărcat.
+
+**[Vezi proiectul, cu toate imaginile →](https://github.com/exelisromania/exelis-guard-web)**
+
+---
+
 ## 🎄 Etichete de Moș Crăciun
 
 ![Etichete de Moș Crăciun](imagini/craciun-cover.jpg)
@@ -110,4 +132,4 @@ Același lucru, pentru ghetuțele din 6 decembrie.
 
 Ai o idee sau vrei un proiect asemănător? Scrie-mi prin formularul de pe **[exelis-code.netlify.app](https://exelis-code.netlify.app)**.
 
-<sub>Filmele din imaginile Exelis Movies Manager sunt inventate pentru prezentare.</sub>
+<sub>Filmele din imaginile Exelis Movies Manager și numele din imaginile Exelis Guard sunt inventate pentru prezentare.</sub>
