@@ -4,6 +4,7 @@ Fac programe, aplicații de telefon și site-uri sub numele **Exelis Code**. Toa
 
 | Proiect | Ce este | Unde merge |
 | --- | --- | --- |
+| [💜 Site Exelis Code](#-site-exelis-code) | Site-ul studioului, cu toate proiectele | Online |
 | [🎬 Exelis Movies Manager](#-exelis-movies-manager) | Biblioteca ta de filme | Windows |
 | [📰 Exelis 24h News](#-exelis-24h-news) | Știri verificate din sute de surse | Windows, Android |
 | [🖼️ Manager Poze](#%EF%B8%8F-manager-poze) | Galerie foto cu AI, pe calculatorul tău | Windows |
@@ -11,6 +12,23 @@ Fac programe, aplicații de telefon și site-uri sub numele **Exelis Code**. Toa
 | [🛡️ Exelis Guard](#%EF%B8%8F-exelis-guard) | Alarma casei, pe telefon | Android, iPhone |
 | [🎄 Etichete de Moș Crăciun](#-etichete-de-moș-crăciun) | Etichete de cadou de printat | În browser |
 | [🎁 Etichete de Moș Nicolae](#-etichete-de-moș-nicolae) | Etichete pentru 6 decembrie | În browser |
+
+---
+
+## 💜 Site Exelis Code
+
+![Site Exelis Code](imagini/exelis-code.jpg)
+
+Site-ul studioului Exelis Code: o pagină animată, în temă întunecată violet, unde sunt prezentate toate proiectele. `// build. ship. grow.`
+
+- Sigla E/> e făcută din particule care se mișcă după mouse.
+- Are un terminal în care scrii comenzi, de exemplu `proiecte` sau `open guard`.
+- R00t, un motan negru cu ochelari de soare, răspunde la întrebări despre proiecte.
+- Fiecare proiect are pagina lui, cu capturi, funcții și versiune.
+- Are secțiunea Utilitare, cu aplicații gratuite de descărcat, și formular de contact.
+- E făcut cu grijă la securitate: fără cod inline, cu reguli stricte de conținut și semnături pe fiecare script.
+
+**[Deschide site-ul →](https://exelis-code.netlify.app)**
 
 ---
 
