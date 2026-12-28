@@ -7,7 +7,7 @@ Fac programe, aplicații de telefon și site-uri sub numele **Exelis Code**. Toa
 | [💜 Site Exelis Code](#-site-exelis-code) | Site-ul studioului, cu toate proiectele | Online | [Deschide](https://exelis-code.netlify.app) |
 | [🏢 FLM HUB](#-flm-hub) | Platforma firmei pentru promoteri și delegații | Pe serverul firmei | Doar pentru firmă |
 | [🎬 Exelis Movies Manager](#-exelis-movies-manager) | Biblioteca ta de filme | Windows | În curând |
-| [📰 Exelis 24h News](#-exelis-24h-news) | Știri verificate din sute de surse | Windows, Android | [Windows](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-NEWS-PC-Setup-1.0.8.exe) · [Android](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-24H-NEWS-1.4.3.apk) |
+| [📰 Exelis 24h News](#-exelis-24h-news) | Știri verificate din sute de surse | Windows, Android | [Windows](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-NEWS-PC-Setup-1.0.8.exe) · [Android](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-24H-NEWS-1.4.4.apk) |
 | [📺 Exelis Android Media](#-exelis-android-media) | TV, radio, YouTube și fișierele tale în mașină | Android, Android Auto | Nu încă |
 | [🛡️ Exelis Guard](#%EF%B8%8F-exelis-guard) | Alarma casei, pe telefon | Android, iPhone | Nu încă |
 | [🎄 Etichete de Moș Crăciun](#-etichete-de-moș-crăciun) | Etichete de cadou de printat | În browser | [Deschide](https://exelisromania.github.io/etichete-mos-craciun/) |
@@ -88,7 +88,7 @@ Adună știri din aproape 300 de surse, din presă și de pe Telegram, și îți
 | --- | --- |
 | ![Răspunsul la Verifică știrea](imagini/news-verificare.jpg) | ![Pe telefon](imagini/news-telefon.jpg) |
 
-**[Vezi proiectul, cu toate imaginile →](https://github.com/exelisromania/exelis-news-updates)** · **[⬇️ Descarcă pentru Windows](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-NEWS-PC-Setup-1.0.8.exe)** · **[⬇️ Descarcă pentru Android](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-24H-NEWS-1.4.3.apk)**
+**[Vezi proiectul, cu toate imaginile →](https://github.com/exelisromania/exelis-news-updates)** · **[⬇️ Descarcă pentru Windows](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-NEWS-PC-Setup-1.0.8.exe)** · **[⬇️ Descarcă pentru Android](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-24H-NEWS-1.4.4.apk)**
 
 ---
 
