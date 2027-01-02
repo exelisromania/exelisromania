@@ -102,12 +102,14 @@ Televiziune, radio, YouTube, browser și fișierele de pe telefon, într-o singu
 - Vezi două posturi deodată și alegi care se aude.
 - Digi Online se deschide cu contul tău, direct din lista de posturi.
 - Trei teme complete: Neon, Cinema și Cockpit.
-- La prima pornire te ghidează pas cu pas. La actualizare verifică semnătura și permisiunile înainte să instaleze.
+- Alegi calitatea imaginii, până la 1080p.
+- La prima pornire te ghidează pas cu pas și arată doar ce mai lipsește. La actualizare verifică semnătura și permisiunile înainte să instaleze.
 
 | | |
 | --- | --- |
 | ![Posturile TV](imagini/media-tv.jpg) | ![Două posturi deodată](imagini/media-doua-posturi.jpg) |
 | ![Tema Cinema](imagini/media-cinema.jpg) | ![Tema Cockpit](imagini/media-cockpit.jpg) |
+| ![Pașii de la prima deschidere](imagini/media-pasi.jpg) | ![Ecranul de pornire](imagini/media-pornire.jpg) |
 
 Imaginea e pentru când stai pe loc sau pentru pasager, niciodată pentru cel care conduce.
 
